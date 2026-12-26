@@ -38,14 +38,15 @@ footer a{margin-right:1rem}
 <main>
 <section id="fr" lang="fr">
 <h1>Politique de confidentialité de Kotohana</h1>
-<p class="date">Dernière mise à jour : 15 décembre 2026</p>
+<p class="date">Dernière mise à jour : 26 décembre 2026</p>
 
 <div class="box">
 <h2 style="margin-top:.5rem">En bref</h2>
 <ul>
-<li>Kotohana n'a pas de compte. L'application ne te demande ni ton nom, ni ton e-mail, ni ta position.</li>
+<li>Kotohana n'a pas de compte. L'application ne te demande ni ton nom, ni ton e-mail, et n'accède pas à la localisation de ton iPhone.</li>
 <li>Tes favoris et tes réglages restent sur ton iPhone.</li>
-<li>Seul le service d'abonnement (RevenueCat) reçoit des données techniques, pour faire fonctionner l'achat et la restauration de ton abonnement.</li>
+<li>Le service d'abonnement (RevenueCat) reçoit des données techniques, pour faire fonctionner l'achat et la restauration de ton abonnement.</li>
+<li>Seulement si tu l'acceptes : des statistiques d'utilisation (PostHog) et des rapports de plantage (Sentry). Tu peux changer d'avis à tout moment dans Réglages.</li>
 <li>Pas de publicité, pas de suivi entre applications, aucune donnée vendue.</li>
 <li>Une question : <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>.</li>
 </ul>
@@ -55,7 +56,7 @@ footer a{margin-right:1rem}
 <p>Kotohana est une application indépendante, éditée sous le nom « Kotohana ». Pour toute question sur tes données : <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>.</p>
 
 <h2>2. Ce qui reste sur ton iPhone</h2>
-<p>L'application garde sur ton téléphone : ton thème et ta langue, les photos de fond choisies, le fait que tu as vu l'introduction, tes proverbes favoris, ton rappel quotidien (heure et activation), la date de ton premier lancement et le fait que tu as vu l'indice de glissement. Ces données ne quittent pas ton iPhone et disparaissent quand tu désinstalles l'application.</p>
+<p>L'application garde sur ton téléphone : ton thème et ta langue, les photos de fond choisies, le fait que tu as vu l'introduction, tes proverbes favoris, ton rappel quotidien (heure et activation), la date de ton premier lancement, le fait que tu as vu l'indice de glissement et ton choix concernant les statistiques et les rapports de plantage. Ces données ne quittent pas ton iPhone et disparaissent quand tu désinstalles l'application.</p>
 
 <h2>3. Notifications</h2>
 <p>Le rappel quotidien est facultatif. Il est programmé sur ton iPhone : aucun serveur n'envoie ces notifications et l'application ne demande aucun jeton de notification. iOS te demande l'autorisation seulement quand tu actives le rappel. Tu peux la retirer à tout moment dans Réglages &gt; Notifications &gt; Kotohana. La notification affiche le nom de l'application et l'accroche du proverbe du jour.</p>
@@ -72,25 +73,31 @@ footer a{margin-right:1rem}
 </ul>
 <p>Ces données ne contiennent ni ton nom ni ton e-mail. Elles servent à gérer ton accès Premium et à produire des statistiques d'achat. RevenueCat les héberge aux États-Unis (Amazon Web Services) ; ce transfert est encadré par l'accord de traitement de données de RevenueCat. Sa politique : <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
 
-<h2>5. Partage d'une carte</h2>
+<h2>5. Statistiques d'utilisation et rapports de plantage (avec ton accord)</h2>
+<p>Au premier lancement, l'application te demande si tu acceptes d'aider à l'améliorer. Si tu refuses, rien n'est envoyé à PostHog ni à Sentry. Si tu acceptes, tu peux retirer ton accord à tout moment dans les réglages de l'application, rubrique Confidentialité, avec l'interrupteur « Statistiques et rapports de plantage » : l'envoi s'arrête aussitôt.</p>
+<p><strong>Statistiques d'utilisation (PostHog).</strong> PostHog Inc. reçoit, sur ses serveurs situés dans l'Union européenne : un identifiant aléatoire créé pour ton installation ; les écrans de l'introduction que tu vois ; ta réponse à la demande de notification ; l'affichage de l'écran Premium et l'endroit d'où tu l'ouvres ; le toucher du bouton qui lance l'essai ; le début d'un essai ou un achat, et l'offre choisie ; les proverbes affichés (identifiant et catégorie) ; la fermeture de la fenêtre de partage d'une carte (format) ; les touchers sur une catégorie verrouillée ; l'ouverture et la fermeture de l'application ; des informations techniques comme le modèle de l'appareil, les versions d'iOS et de l'application, et la langue. Ton adresse IP sert à estimer ton pays et ta ville de façon approximative, puis elle n'est pas conservée. Ces données servent à comprendre comment l'application est utilisée et à l'améliorer. PostHog les conserve pendant la durée prévue par son offre gratuite (un an). Sa politique : <a href="https://posthog.com/privacy">https://posthog.com/privacy</a></p>
+<p><strong>Rapports de plantage (Sentry).</strong> Functional Software, Inc. (Sentry) reçoit, sur ses serveurs situés dans l'Union européenne : en cas de plantage ou d'erreur, la description technique de l'erreur (message, emplacement dans le code), la version de l'application, le modèle de l'appareil et la version d'iOS ; un identifiant aléatoire d'installation ; le début et la fin de tes sessions d'utilisation, et si elles se sont terminées par un plantage. Ton adresse IP n'est pas conservée. Ces données servent à corriger les bugs. Sentry les conserve 30 jours (offre gratuite) ; celles reçues pendant la période d'essai de Sentry sont conservées 90 jours. Sa politique : <a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a></p>
+<p>Ces données ne contiennent ni ton nom ni ton e-mail. PostHog et Sentry sont des sociétés américaines ; leurs accords de traitement de données encadrent les transferts éventuels.</p>
+
+<h2>6. Partage d'une carte</h2>
 <p>Quand tu partages un proverbe, l'application crée une image temporaire et la remet à l'application que tu choisis dans la feuille de partage d'iOS. Si tu choisis « Enregistrer l'image », iOS te demande l'autorisation d'ajouter l'image à ta photothèque. Kotohana ne lit pas tes photos.</p>
 
-<h2>6. Nous écrire</h2>
+<h2>7. Nous écrire</h2>
 <p>Le bouton « Contact » ouvre ton application de messagerie. Si tu envoies le message, nous recevons ton adresse e-mail et ton texte, et nous les utilisons seulement pour te répondre et suivre ta demande.</p>
 
-<h2>7. Liens externes</h2>
+<h2>8. Liens externes</h2>
 <p>Certains liens (crédits photo Unsplash et Pexels, licences, page des abonnements Apple) ouvrent des sites tiers dans ton navigateur ou dans l'App Store. Leurs propres politiques s'appliquent.</p>
 
-<h2>8. Ce que Kotohana ne fait pas</h2>
-<p>Pas de publicité. Pas de suivi entre applications ni de demande d'autorisation de suivi. Pas de localisation, de caméra, de micro ni d'accès à tes contacts. Pas de revente de données.</p>
+<h2>9. Ce que Kotohana ne fait pas</h2>
+<p>Pas de publicité. Pas de suivi entre applications ni de demande d'autorisation de suivi. Pas d'accès à la localisation de ton iPhone, à la caméra, au micro ni à tes contacts. Pas de revente de données.</p>
 
-<h2>9. Pourquoi nous traitons ces données</h2>
-<p>Pour exécuter le service que tu demandes (achat, restauration et accès Premium), et dans notre intérêt légitime de faire fonctionner l'application et de mesurer les achats.</p>
+<h2>10. Pourquoi nous traitons ces données</h2>
+<p>Pour exécuter le service que tu demandes (achat, restauration et accès Premium), et dans notre intérêt légitime de faire fonctionner l'application et de mesurer les achats. Pour les statistiques d'utilisation et les rapports de plantage : ton consentement, que tu peux retirer à tout moment.</p>
 
-<h2>10. Tes droits</h2>
-<p>Tu peux demander l'accès à tes données, leur rectification, leur effacement, la limitation ou l'opposition au traitement, et leur portabilité, en écrivant à <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>. Comme les données d'achat sont rattachées à un identifiant anonyme, nous pouvons avoir besoin d'un élément supplémentaire pour les retrouver ; nous te l'expliquerons. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+<h2>11. Tes droits</h2>
+<p>Tu peux retirer ton consentement aux statistiques et aux rapports de plantage dans Réglages. Tu peux aussi demander l'accès à tes données, leur rectification, leur effacement, la limitation ou l'opposition au traitement, et leur portabilité, en écrivant à <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>. Comme ces données sont rattachées à des identifiants aléatoires, nous pouvons avoir besoin d'un élément supplémentaire pour les retrouver ; nous te l'expliquerons. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
 
-<h2>11. Modifications</h2>
+<h2>12. Modifications</h2>
 <p>Si cette politique change, la date ci-dessus sera mise à jour.</p>
 
 <p>Conditions d'utilisation : contrat de licence standard d'Apple, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
@@ -98,14 +105,15 @@ footer a{margin-right:1rem}
 
 <section id="en" lang="en">
 <h1>Kotohana Privacy Policy</h1>
-<p class="date">Last updated: December 15, 2026</p>
+<p class="date">Last updated: December 26, 2026</p>
 
 <div class="box">
 <h2 style="margin-top:.5rem">In short</h2>
 <ul>
-<li>Kotohana has no accounts. The application does not ask for your name, your email or your location.</li>
+<li>Kotohana has no accounts. The application does not ask for your name or your email, and does not access your iPhone's location.</li>
 <li>Your favorites and settings stay on your iPhone.</li>
-<li>Only the subscription service (RevenueCat) receives technical data, so that purchasing and restoring your subscription work.</li>
+<li>The subscription service (RevenueCat) receives technical data, so that purchasing and restoring your subscription work.</li>
+<li>Only if you accept: usage statistics (PostHog) and crash reports (Sentry). You can change your mind at any time in Settings.</li>
 <li>No ads, no cross-app tracking, no data sold.</li>
 <li>Questions: <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>.</li>
 </ul>
@@ -115,7 +123,7 @@ footer a{margin-right:1rem}
 <p>Kotohana is an independent application, published under the name "Kotohana". For any question about your data: <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>.</p>
 
 <h2>2. What stays on your iPhone</h2>
-<p>The application keeps on your phone: your theme and language, the background photos you picked, whether you have seen the introduction, your favorite proverbs, your daily reminder (time and on/off), the date of your first launch and whether you have seen the swipe hint. This data never leaves your iPhone and disappears when you delete the application.</p>
+<p>The application keeps on your phone: your theme and language, the background photos you picked, whether you have seen the introduction, your favorite proverbs, your daily reminder (time and on/off), the date of your first launch, whether you have seen the swipe hint and your choice about statistics and crash reports. This data never leaves your iPhone and disappears when you delete the application.</p>
 
 <h2>3. Notifications</h2>
 <p>The daily reminder is optional. It is scheduled on your iPhone: no server sends these notifications and the application does not request any push token. iOS asks for your permission only when you turn the reminder on. You can withdraw it at any time in Settings &gt; Notifications &gt; Kotohana. The notification shows the application name and the hook of the day's proverb.</p>
@@ -132,25 +140,31 @@ footer a{margin-right:1rem}
 </ul>
 <p>This data contains neither your name nor your email. It is used to manage your Premium access and to produce purchase statistics. RevenueCat hosts it in the United States (Amazon Web Services); this transfer is covered by RevenueCat's data processing agreement. Its policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
 
-<h2>5. Sharing a card</h2>
+<h2>5. Usage statistics and crash reports (with your consent)</h2>
+<p>On first launch, the application asks whether you agree to help improve it. If you decline, nothing is sent to PostHog or Sentry. If you accept, you can withdraw your consent at any time in the application's settings, in the Privacy section: sending stops immediately.</p>
+<p><strong>Usage statistics (PostHog).</strong> PostHog Inc. receives, on its servers located in the European Union: a random identifier created for your installation; the introduction screens you see; your answer to the notification request; when the Premium screen is shown and where you opened it from; a tap on the button that starts the trial; the start of a trial or a purchase, and the plan chosen; the proverbs shown (identifier and category); the closing of the share sheet for a card (format); taps on a locked category; when the application is opened and closed; technical information such as device model, iOS and application versions, and language. Your IP address is used to estimate your approximate country and city, and is then not stored. This data helps us understand how the application is used and improve it. PostHog keeps it for the period set by its free plan (one year). Its policy: <a href="https://posthog.com/privacy">https://posthog.com/privacy</a></p>
+<p><strong>Crash reports (Sentry).</strong> Functional Software, Inc. (Sentry) receives, on its servers located in the European Union: when a crash or error happens, the technical description of the error (message, location in the code), the application version, the device model and iOS version; a random installation identifier; the start and end of your usage sessions, and whether they ended in a crash. Your IP address is not stored. This data is used to fix bugs. Sentry keeps it for 30 days (free plan); data received during Sentry's trial period is kept for 90 days. Its policy: <a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a></p>
+<p>This data contains neither your name nor your email. PostHog and Sentry are US companies; their data processing agreements cover any transfers.</p>
+
+<h2>6. Sharing a card</h2>
 <p>When you share a proverb, the application creates a temporary image and hands it to the application you pick in the iOS share sheet. If you choose "Save image", iOS asks for permission to add the image to your photo library. Kotohana does not read your photos.</p>
 
-<h2>6. Contacting us</h2>
+<h2>7. Contacting us</h2>
 <p>The "Contact" button opens your mail application. If you send the message, we receive your email address and your text, and we use them only to reply and follow up on your request.</p>
 
-<h2>7. External links</h2>
+<h2>8. External links</h2>
 <p>Some links (photo credits for Unsplash and Pexels, licenses, Apple's subscriptions page) open third-party sites in your browser or in the App Store. Their own policies apply.</p>
 
-<h2>8. What Kotohana does not do</h2>
-<p>No ads. No cross-app tracking and no tracking permission request. No location, camera, microphone or access to your contacts. No sale of data.</p>
+<h2>9. What Kotohana does not do</h2>
+<p>No ads. No cross-app tracking and no tracking permission request. No access to your iPhone's location, camera, microphone or contacts. No sale of data.</p>
 
-<h2>9. Why we process this data</h2>
-<p>To provide the service you ask for (purchase, restoration and Premium access), and in our legitimate interest in running the application and measuring purchases.</p>
+<h2>10. Why we process this data</h2>
+<p>To provide the service you ask for (purchase, restoration and Premium access), and in our legitimate interest in running the application and measuring purchases. For usage statistics and crash reports: your consent, which you can withdraw at any time.</p>
 
-<h2>10. Your rights</h2>
-<p>You can ask for access to your data, its correction, erasure, restriction or objection to its processing, and its portability, by writing to <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>. Because purchase data is tied to an anonymous identifier, we may need an additional element to find it; we will explain. You can also lodge a complaint with the CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>), the French data protection authority.</p>
+<h2>11. Your rights</h2>
+<p>You can withdraw your consent to statistics and crash reports in Settings. You can also ask for access to your data, its correction, erasure, restriction or objection to its processing, and its portability, by writing to <a href="mailto:kotohana.app@icloud.com">kotohana.app@icloud.com</a>. Because this data is tied to random identifiers, we may need an additional element to find it; we will explain. You can also lodge a complaint with the CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>), the French data protection authority.</p>
 
-<h2>11. Changes</h2>
+<h2>12. Changes</h2>
 <p>If this policy changes, the date above will be updated.</p>
 
 <p>Terms of use: Apple's standard license agreement, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
